@@ -1,6 +1,8 @@
 ### 
 Python Embedded Developer 
 
+Next.js framework Website Developer
+
 Electrical Engineer 2022 Lawrence Tech
 
 
