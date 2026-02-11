@@ -1,5 +1,7 @@
 ### 
-Python Embedded Developer 
+System Engineer who wears too many hats 
+
+Python AND Embedded Developer 
 
 Next.js framework Website Developer
 
